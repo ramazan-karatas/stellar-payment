@@ -1,0 +1,165 @@
+{
+  "task": "Build a simple Level 1 Stellar Testnet dApp",
+  "project_name": "Stellar Simple Payment dApp",
+  "goal": "Create a beginner-friendly web dApp that connects to Freighter wallet, uses Stellar Testnet, shows XLM balance, and sends XLM transactions.",
+  "tech_stack": {
+    "frontend": "React + Vite",
+    "language": "JavaScript",
+    "styling": "CSS",
+    "stellar_tools": [
+      "Freighter wallet",
+      "Stellar Testnet",
+      "Stellar SDK or official Stellar JS libraries"
+    ]
+  },
+  "requirements": [
+    "Set up Freighter wallet connection",
+    "Use Stellar Testnet only",
+    "Implement Connect Wallet button",
+    "Implement Disconnect Wallet button",
+    "After wallet connection, fetch and display connected wallet public address",
+    "Fetch connected wallet's XLM balance from Stellar Testnet",
+    "Display balance clearly in the UI",
+    "Create a simple payment form with recipient address and amount input",
+    "Send XLM transaction on Stellar Testnet",
+    "Show loading state while transaction is being sent",
+    "Show success message when transaction succeeds",
+    "Show failure/error message when transaction fails",
+    "Display transaction hash after successful transaction",
+    "Use clean error handling for wallet, balance, and transaction errors"
+  ],
+  "app_pages": [
+    {
+      "name": "Main Page",
+      "features": [
+        "Project title",
+        "Short explanation: Stellar Testnet Simple Payment dApp",
+        "Connect Wallet / Disconnect Wallet button",
+        "Connected wallet address",
+        "XLM balance card",
+        "Refresh balance button",
+        "Payment form: recipient address + amount",
+        "Send XLM button",
+        "Transaction result area"
+      ]
+    }
+  ],
+  "implementation_steps": [
+    {
+      "step": 1,
+      "title": "Create the React project",
+      "details": [
+        "Use Vite React JavaScript template",
+        "Install necessary Stellar and Freighter packages",
+        "Keep the file structure simple"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Build the UI first",
+      "details": [
+        "Create a clean single-page interface",
+        "Use simple CSS",
+        "Make it readable and beginner friendly",
+        "Do not over-engineer the design"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Implement wallet connection",
+      "details": [
+        "Detect whether Freighter is installed",
+        "Connect to Freighter wallet",
+        "Get the public key of the connected wallet",
+        "Store wallet address in React state",
+        "Add disconnect functionality by clearing wallet state"
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Fetch XLM balance",
+      "details": [
+        "Use Stellar Testnet Horizon endpoint",
+        "Fetch account details using the connected public key",
+        "Find native asset balance",
+        "Display XLM balance in the UI",
+        "Handle cases where the account is not funded yet"
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Send XLM transaction",
+      "details": [
+        "Create a payment transaction on Stellar Testnet",
+        "Use the connected wallet as the sender",
+        "Use recipient public key and amount from form inputs",
+        "Sign the transaction using Freighter",
+        "Submit the signed transaction to Stellar Testnet",
+        "Display transaction hash on success",
+        "Display clear error message on failure"
+      ]
+    },
+    {
+      "step": 6,
+      "title": "Final checks",
+      "details": [
+        "Make sure the app only uses Stellar Testnet",
+        "Make sure connect/disconnect works",
+        "Make sure balance display works",
+        "Make sure transaction feedback is visible",
+        "Make sure errors are understandable",
+        "Add short README instructions"
+      ]
+    }
+  ],
+  "file_structure": {
+    "src/App.jsx": "Main app logic and UI",
+    "src/App.css": "All styling",
+    "src/main.jsx": "React entry point",
+    "README.md": "Setup, run instructions, and testnet explanation"
+  },
+  "important_notes": [
+    "Keep the project simple. Do not add backend.",
+    "Do not use mainnet.",
+    "Do not add authentication system.",
+    "Do not add database.",
+    "Do not add complex routing.",
+    "Do not add unnecessary libraries.",
+    "The goal is to satisfy Level 1 requirements clearly.",
+    "Use comments in important parts of the code so I can explain the project later."
+  ],
+  "expected_ui_text": {
+    "title": "Stellar Testnet Payment dApp",
+    "description": "Connect your Freighter wallet, check your XLM balance, and send testnet XLM.",
+    "connect_button": "Connect Freighter Wallet",
+    "disconnect_button": "Disconnect Wallet",
+    "balance_label": "XLM Balance",
+    "send_button": "Send XLM",
+    "success_message": "Transaction successful",
+    "failure_message": "Transaction failed"
+  },
+  "README_should_include": [
+    "How to install dependencies",
+    "How to run the project locally",
+    "How to install Freighter wallet",
+    "How to switch Freighter to Stellar Testnet",
+    "How to get testnet XLM from Stellar Laboratory Friendbot",
+    "How to test sending XLM",
+    "Mention that this project is for Stellar Testnet only"
+  ],
+  "final_output_expected_from_codex": [
+    "Working React project",
+    "Clean UI",
+    "Freighter wallet connection",
+    "Wallet disconnect",
+    "XLM balance fetch",
+    "XLM testnet transaction sending",
+    "Success/failure transaction feedback",
+    "Transaction hash display",
+    "README file"
+  ],
+  "progress_tracking": {
+    "progress_file": "progress.json",
+    "format": "json"
+  }
+}
